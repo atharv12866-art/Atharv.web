@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atharv's New Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #07111f;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    background: #0d1b2a;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.4);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background:
+        radial-gradient(circle at top, #123456, #07111f 65%);
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 20px;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #38bdf8;
+    color: #06111d;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+    background: white;
+}
+
+/* SECTIONS */
+section {
+    padding: 70px 8%;
+}
+
+.title {
+    text-align: center;
+    font-size: 35px;
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+/* ABOUT */
+.about {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #dbeafe;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #0d1b2a;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #193b56;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56,189,248,0.15);
+}
+
+.card h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+/* PROJECTS */
+.project {
+    background: #0d1b2a;
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #38bdf8;
+}
+
+.project h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 12px;
+    color: #cbd5e1;
+}
+
+/* FOOTER */
+footer {
+    background: #050b14;
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+}
+
+/* MOBILE */
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">ATHARV</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div>
+        <h1>Hi, I'm <span>Atharv</span> 👋</h1>
+        <p>Student • Car Lover • Future Software Engineer • Creator</p>
+        <a href="#about" class="btn">Explore My Website</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+        <p>
+            Welcome to my personal website! 🚀
+            I'm Atharv, a student who loves technology, cars,
+            coding and creating new projects.
+            This website is my own digital space where I can
+            show my interests, skills and projects.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="title">My Skills & Interests</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>💻 Coding</h3>
+            <p>
+                Learning programming and building
+                my own websites and projects.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚗 Cars</h3>
+            <p>
+                I love SUVs, new cars, features,
+                engines and car technology.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🤖 Technology</h3>
+            <p>
+                Interested in AI, software,
+                computers and new technology.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Gaming</h3>
+            <p>
+                I enjoy exploring different games
+                and discovering new gaming experiences.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="title">My Projects</h2>
+
+    <div class="cards">
+
+        <div class="project">
+            <h3>🌐 Personal Website</h3>
+            <p>
+                My own professional personal website.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>🧮 Calculator</h3>
+            <p>
+                A stylish calculator project made with coding.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>📝 Quiz Website</h3>
+            <p>
+                An interactive quiz project for learning and fun.
+            </p>
+        </div>
+
+        <div class="project">
+            <h3>🚘 Car Project</h3>
+            <p>
+                A website dedicated to my interest in cars.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="title">Contact</h2>
+
+    <div class="contact">
+        <p>👤 Name: Atharv</p>
+        <p>💻 Website Creator: Atharv</p>
+        <p>🚀 Future Software Engineer</p>
+
+        <br>
+
+        <a href="#home" class="btn">Back to Top ↑</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Atharv | Made with ❤️ and Code
+</footer>
+
+</body>
+</html>
